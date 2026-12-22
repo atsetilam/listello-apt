@@ -1,18 +1,18 @@
 Package: listello
 Architecture: amd64
-Version: 0.1.2
+Version: 0.1.3
 Priority: optional
 Section: utils
 Maintainer: Giulio Malitesta <atsetilam@gmail.com>
-Installed-Size: 10085
+Installed-Size: 10093
 Depends: libc6 (>= 2.39), libcairo2 (>= 1.7.2), libdbus-1-3 (>= 1.10), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.4.2), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.7.2), libpipewire-0.3-0t64 (>= 0.3.1), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), librsvg2-2 (>= 2.46.0), libstdc++6 (>= 5.2), libudev1 (>= 183), qt6-declarative-private-abi (= 6.10.2), fonts-inter, qml6-module-org-kde-desktop, qml6-module-org-kde-kirigami, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window
 Conflicts: tiny-dfr
-Filename: pool/resolute/main/amd64/listello_0.1.2_ubuntu26.04_amd64.deb
-Size: 2455574
-MD5sum: c8578a02e17a91ddbf2f0e46d3454b7b
-SHA1: 0fb576de017af369a977cc0b448e1dfdeba3329b
-SHA256: 60f30f452b1eb60d3d69ade4861b7798c12cc977c895bf7feb5774d88b98c857
-SHA512: 2311c75b90fc3623a2070864320aeba00bd665230b97adf73a4a608ba7a0d25e0a320664db658f46d4dbc2010abf2d4dcb6be963076205ae740c49cb5c31da99
+Filename: pool/resolute/main/amd64/listello_0.1.3_ubuntu26.04_amd64.deb
+Size: 2458366
+MD5sum: c136d49eacfae0478d1eeaa3f5894af6
+SHA1: 5c1b1985838e6b51767fac13c37b3ccfbaf343ec
+SHA256: 505241c7eb41834ea8ddac15a342e4b290e49a64f3377660e983f190dcf95aad
+SHA512: 2ec294b3665d7a4b6309e676c65ec9da02e925655c37b9df40bb0d1f0e95f23b7d824dbb448492345c60af4b90856504a1635ce3fc672542889df6322e8d15e4
 Homepage: https://github.com/atsetilam/listello
 Description: Widgets and a Dock for the MacBook Pro Touch Bar
  listello draws function keys, media keys, widgets and an app Dock on the Touch Bar of

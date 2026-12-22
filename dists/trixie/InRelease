@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Tue, 22 Dec 2026 04:51:07 +0000
+Date: Tue, 22 Dec 2026 21:44:24 +0000
 Label: listello
 Origin: listello
 Suite: trixie
 MD5Sum:
- 226640c337aade3531e8615f935b5519             1834 main/binary-amd64/Packages
- 56f4d0d849f9497a0a6e3e87b93bffdc             1014 main/binary-amd64/Packages.gz
+ d43b673d8b1a1a6a06ddb60284f58f31             1834 main/binary-amd64/Packages
+ 34653056b041500d3f6e402bbac5098d             1016 main/binary-amd64/Packages.gz
 SHA1:
- 78c5afddab883a31404c47b006e1bfca4d1878e2             1834 main/binary-amd64/Packages
- 6953c7e84bc6a379a26222fbb49fc5e948b565d0             1014 main/binary-amd64/Packages.gz
+ 2d7b5b1637c82e47b30070bf46622787477be744             1834 main/binary-amd64/Packages
+ eb28bce227b5a531d839dc0781585a27e9975e8e             1016 main/binary-amd64/Packages.gz
 SHA256:
- 38a87b5849d774a67c6faae33129c5d73d123bca119f945a79522f6250a4dcb5             1834 main/binary-amd64/Packages
- 5cbdeba54b0edecec7b059e416cde2b81ca58ee1ae4306936520a237d5876665             1014 main/binary-amd64/Packages.gz
+ 2292d825ce9826ef5de1707d3e28d909b1a277049a6290c79157a051c4c6271c             1834 main/binary-amd64/Packages
+ 8d42f8bbac0774b4c38f07a71ec886bb20202412ece7dbe0fd40b5e3a268a4dd             1016 main/binary-amd64/Packages.gz
 SHA512:
- 46b8ade771e58d0570b395c35b8f392ed1ddbc54217b7442833995fe644065f70ca2d244459625b032f61d18e932f91a03fa566080fc6b8a343bc2d4e4360550             1834 main/binary-amd64/Packages
- f341e0a403a646ce2f9f06b7e75ec92c853ede040df2dfb67a2bc3e872b2a1f481a5ab1355d48366bddb974a24b8f2975fd96a82160d491b15a48219483c3d29             1014 main/binary-amd64/Packages.gz
+ ea46541fc4224be654dab58174f4b980bf7b04dfdb0710079107ae9e1ba5e9a018a4788b262e1af7971e45989459cb0590d5db8d46d851274f37843e3cc69fcb             1834 main/binary-amd64/Packages
+ 23ae983039a288140692bcfc207377eb201e2c52a877b8a05c7ab8aebed0fd3904ca55b553642f2f82765b26cf4b5916a32b3a921d57dc1d5615fea7aa366cb7             1016 main/binary-amd64/Packages.gz
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQ1qecYw86vWyqqbA60Y5t0X5mgrwUCayoBuwAKCRC0Y5t0X5mg
-r7wvAP9M7PdLU7bP0g9mjvw+xDac73hEUlVXv4dC0j/nph/frAD/eOelR0DkVV5D
-3NJFy3TA7fUI63m6XYzKO/yiyAfhiQo=
-=Lf+w
+iHUEARYKAB0WIQQ1qecYw86vWyqqbA60Y5t0X5mgrwUCayrvOQAKCRC0Y5t0X5mg
+r1RZAP9YMiogsBDfpWrzHEp9STPD3vICS28Uf7lQULmvigOCSwEAtpnoMwg5zVvr
+khRkgmb8XtPeRv3G3zi6HG90p4QwtQo=
+=62AV
 -----END PGP SIGNATURE-----
