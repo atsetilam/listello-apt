@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: resolute
+Components: main
+Date: Tue, 22 Dec 2026 04:51:10 +0000
+Label: listello
+Origin: listello
+Suite: resolute
+MD5Sum:
+ 81ac92c452819394cbc7278eef4c826b             1849 main/binary-amd64/Packages
+ 4bbae75a043ad203ba70630e07def1b5             1022 main/binary-amd64/Packages.gz
+SHA1:
+ 85b6a688fa55b78dac8d31c3f849a8d6e92cae53             1849 main/binary-amd64/Packages
+ 76af4ef4100c3ff5517fd021a8ff6bdc39ffea04             1022 main/binary-amd64/Packages.gz
+SHA256:
+ f954b061215776c74ed10c3cd0abf38c83717b9954b655d28683cb4ca2855b07             1849 main/binary-amd64/Packages
+ d16a909320e34e7c155d37b3ef152ad729869de33e308d6219a865e3edd8f2c6             1022 main/binary-amd64/Packages.gz
+SHA512:
+ 0144c60a397a0996caf03724c8c40cbb161a14fae0271af6a7ad22a7b86bf613381f30a23c6e73345801f9fd880d515bb87998aae937f89eaa9120d1177ca7f9             1849 main/binary-amd64/Packages
+ 120ef50c935f296435a0de0aba4265d610396c5c3b4928b7bc45ff12e77e61a5c088c020aad87799cba54a754cda73df1b24daf72266d07432584d6d3f299502             1022 main/binary-amd64/Packages.gz
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ1qecYw86vWyqqbA60Y5t0X5mgrwUCayoBvwAKCRC0Y5t0X5mg
+r0auAPwPcbr2n+/CUuAARn32OQHFQHikc1pymBxCfCfT2fAFJAEAiGSWsIoBnPyI
+c2z8MH/UqYHhaTQmED36YeCwv3mxAAY=
+=W480
+-----END PGP SIGNATURE-----

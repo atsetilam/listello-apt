@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Tue, 22 Dec 2026 04:51:07 +0000
+Label: listello
+Origin: listello
+Suite: trixie
+MD5Sum:
+ 226640c337aade3531e8615f935b5519             1834 main/binary-amd64/Packages
+ 56f4d0d849f9497a0a6e3e87b93bffdc             1014 main/binary-amd64/Packages.gz
+SHA1:
+ 78c5afddab883a31404c47b006e1bfca4d1878e2             1834 main/binary-amd64/Packages
+ 6953c7e84bc6a379a26222fbb49fc5e948b565d0             1014 main/binary-amd64/Packages.gz
+SHA256:
+ 38a87b5849d774a67c6faae33129c5d73d123bca119f945a79522f6250a4dcb5             1834 main/binary-amd64/Packages
+ 5cbdeba54b0edecec7b059e416cde2b81ca58ee1ae4306936520a237d5876665             1014 main/binary-amd64/Packages.gz
+SHA512:
+ 46b8ade771e58d0570b395c35b8f392ed1ddbc54217b7442833995fe644065f70ca2d244459625b032f61d18e932f91a03fa566080fc6b8a343bc2d4e4360550             1834 main/binary-amd64/Packages
+ f341e0a403a646ce2f9f06b7e75ec92c853ede040df2dfb67a2bc3e872b2a1f481a5ab1355d48366bddb974a24b8f2975fd96a82160d491b15a48219483c3d29             1014 main/binary-amd64/Packages.gz
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ1qecYw86vWyqqbA60Y5t0X5mgrwUCayoBuwAKCRC0Y5t0X5mg
+r7wvAP9M7PdLU7bP0g9mjvw+xDac73hEUlVXv4dC0j/nph/frAD/eOelR0DkVV5D
+3NJFy3TA7fUI63m6XYzKO/yiyAfhiQo=
+=Lf+w
+-----END PGP SIGNATURE-----
